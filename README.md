@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo/heno_logo_sombre.svg" alt="HENO ORGANIZER" width="360">
+  <img src="logo/heno_logo_sombre.svg" alt="HENO ORGANIZER" width="360">
 </p>
 
 <p align="center">
@@ -8,14 +8,13 @@
 </p>
 
 <p align="center">
-  <a href="https://akpajoel5-coder.github.io/heno-organizer/">Site officiel</a> ·
   <a href="../../releases/latest">Télécharger</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#contact">Contact</a>
 </p>
 
 <p align="center">
-  <img src="assets/captures/v22_tiro.webp" alt="HENO ORGANIZER 2.2 avec un fond d'écran photo et Tiro, l'assistant" width="900">
+  <img src="captures/v22_tiro.webp" alt="HENO ORGANIZER 2.2 avec un fond d'écran photo et Tiro, l'assistant" width="900">
 </p>
 
 ---
@@ -47,7 +46,7 @@ Il est pensé d'abord pour les entrepreneurs, et il est utile à tout le monde :
 
 ## Nouveautés de la version 2.2
 
-<img src="assets/captures/v22_fonds.webp" alt="Choix du thème et du fond d'écran dans les Paramètres" width="900">
+<img src="captures/v22_fonds.webp" alt="Choix du thème et du fond d'écran dans les Paramètres" width="900">
 
 - **Fonds d'écran photo** : champs, étang, chemin, ponton… ou votre propre image, avec la possibilité d'en changer toutes les 10 minutes.
 - **Panneaux translucides** : le fond reste visible sous chaque page.
@@ -72,16 +71,16 @@ Il est pensé d'abord pour les entrepreneurs, et il est utile à tout le monde :
 
 <table>
   <tr>
-    <td><img src="assets/captures/v22_tableau.webp" alt="Tableau de bord"></td>
-    <td><img src="assets/captures/v22_organiser.webp" alt="Organisation"></td>
+    <td><img src="captures/v22_tableau.webp" alt="Tableau de bord"></td>
+    <td><img src="captures/v22_organiser.webp" alt="Organisation"></td>
   </tr>
   <tr>
     <td align="center">Tableau de bord</td>
     <td align="center">Organisation</td>
   </tr>
   <tr>
-    <td><img src="assets/captures/v22_explorateur.webp" alt="Explorateur"></td>
-    <td><img src="assets/captures/retrouver.webp" alt="Retrouver"></td>
+    <td><img src="captures/v22_explorateur.webp" alt="Explorateur"></td>
+    <td><img src="captures/retrouver.webp" alt="Retrouver"></td>
   </tr>
   <tr>
     <td align="center">Explorateur</td>
@@ -92,17 +91,17 @@ Il est pensé d'abord pour les entrepreneurs, et il est utile à tout le monde :
 ## Tiro, l'assistant
 
 <p>
-  <img src="assets/tiro/tiro_content.svg" alt="Tiro content" width="90">
-  <img src="assets/tiro/tiro_reflechit.svg" alt="Tiro réfléchit" width="90">
-  <img src="assets/tiro/tiro_alerte.svg" alt="Tiro alerte" width="90">
-  <img src="assets/tiro/tiro_bravo.svg" alt="Tiro bravo" width="90">
+  <img src="tiro/tiro_content.svg" alt="Tiro content" width="90">
+  <img src="tiro/tiro_reflechit.svg" alt="Tiro réfléchit" width="90">
+  <img src="tiro/tiro_alerte.svg" alt="Tiro alerte" width="90">
+  <img src="tiro/tiro_bravo.svg" alt="Tiro bravo" width="90">
 </p>
 
 Tiro répond à vos questions sur vos dossiers (« Que contient mon dossier ? », « Ai-je des doublons ? ») et vous guide d'une page à l'autre. Il fonctionne hors ligne.
 
 ## Installation
 
-1. Téléchargez `HENO_ORGANIZER_Setup.exe` depuis la page [Releases](../../releases/latest) ou depuis le [site](https://akpajoel5-coder.github.io/heno-organizer/).
+1. Téléchargez `HENO_ORGANIZER_Setup.exe` depuis la page [Releases](../../releases/latest).
 2. Double-cliquez sur le fichier.
 3. Windows peut afficher un écran bleu **« Windows a protégé votre ordinateur »**. C'est normal : le logiciel est récent et pas encore signé numériquement.
    Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
@@ -119,32 +118,33 @@ Tiro répond à vos questions sur vos dossiers (« Que contient mon dossier ? »
 
 ## Organisation du dépôt
 
-Ce dépôt contient le site vitrine de HENO ORGANIZER, prêt pour GitHub Pages. L'installateur est publié à part, dans les Releases.
+Ce dépôt contient le site vitrine de HENO ORGANIZER (un site statique, sans compilation). L'installateur est publié à part, dans les Releases.
 
 ```
 heno-organizer/
 ├── index.html              Page du site vitrine
 ├── README.md               Ce fichier
-├── .nojekyll               Sert tel quel le site sur GitHub Pages
-└── assets/
-    ├── captures/           Captures d'écran de l'application (.webp)
-    ├── videos/             Vidéos de présentation et leurs vignettes
-    ├── logo/               Logo, symbole et icône HENO
-    └── tiro/               Les 4 humeurs de Tiro (.svg)
+├── captures/               Captures d'écran de l'application (.webp)
+├── videos/                 Vidéos de présentation et leurs vignettes
+├── logo/                   Logo, symbole et icône HENO
+└── tiro/                   Les 4 humeurs de Tiro (.svg)
 ```
 
 ## Mettre le site en ligne
 
-1. Créez un dépôt **public** nommé `heno-organizer` et envoyez-y ces fichiers.
-2. Dans **Settings › Pages**, choisissez la branche `main` et le dossier `/ (root)`.
-3. Dans **Releases › Draft a new release**, créez la version `v2.2.6` et joignez l'installateur sous le nom exact `HENO_ORGANIZER_Setup.exe`.
-4. Le site est en ligne quelques minutes plus tard sur `https://akpajoel5-coder.github.io/heno-organizer/`.
+Le site est hébergé sur **Cloudflare Pages**, relié à ce dépôt GitHub :
 
-Les boutons « Télécharger » du site utilisent la constante `DL` en bas de `index.html`. Pour pointer vers la dernière release, remplacez sa valeur par :
+1. Dans Cloudflare : **Workers & Pages › Créer › Pages › Se connecter à Git**, puis choisissez le dépôt `heno-organizer`.
+2. Réglages de build : préréglage **Aucun**, commande de build **vide**, répertoire de sortie **`/`**.
+3. Chaque envoi sur la branche `main` met le site à jour automatiquement.
+
+L'installateur se publie dans **Releases › Draft a new release** (version `v2.2.6`), sous le nom exact `HENO_ORGANIZER_Setup.exe`. Les boutons « Télécharger » du site pointent vers :
 
 ```
-https://github.com/akpajoel5-coder/heno-organizer/releases/latest/download/HENO_ORGANIZER_Setup.exe
+https://github.com/jeanhenoc005/heno-organizer/releases/latest/download/HENO_ORGANIZER_Setup.exe
 ```
+
+Ce lien se change dans la constante `DL`, en bas de `index.html`.
 
 ## Contact
 
