@@ -300,36 +300,36 @@ dialog p{color:var(--mute);margin-bottom:18px}
 const DL = 'https://github.com/jeanhenoc005/heno-organizer/releases/latest/download/HENO_ORGANIZER_Setup.exe';
 
 const F = [
-  {./captures/'v22_tableau', t:'Tableau de bord', h:'Votre dossier en un coup d\'œil', p:'Nombre de fichiers, place utilisée, gros fichiers, doublons, répartition par type : tout s\'affiche dès l\'analyse, en moins d\'une seconde.', l:['Analyse instantanée','Dossiers système ignorés','Logiciels protégés']},
-  {./captures/'v22_explorateur', t:'Explorateur', h:'Vos fichiers, avec de vraies icônes', p:'Un explorateur intégré, avec les icônes de dossiers que vous connaissez : Bureau, Documents, Images, Téléchargements. Accès rapide et dossiers récents à gauche.', l:['Icônes façon Windows','Liste ou grandes icônes','Accès rapide et récents']},
-  {./captures/'v22_organiser', t:'Organiser', h:'Un plan de rangement, en un clic', p:'HENO regarde un dossier en vrac et propose un plan clair : par type de fichier, ou par année puis par type. Vous voyez le résultat avant d\'appliquer.', l:['Schéma avant / après','Rien d\'écrasé ni supprimé','Annulable en un clic']},
-  {./captures/'retrouver', t:'Retrouver', h:'Demandez, Tiro trouve', p:'Tapez votre recherche comme vous la diriez : « mes photos de vacances de l\'été dernier ». Tiro comprend le type, la période et les mots-clés.', l:['Recherche en français courant','Filtres compris automatiquement','Aussi depuis le volet Tiro']},
-  {./captures/'range', t:'Se range tout seul', h:'Le dossier Téléchargements reste propre', p:'Activez le rangement automatique : chaque nouveau fichier part dans le bon dossier, selon vos règles.', l:['Désactivé par défaut','Vos propres règles','Chaque rangement s\'annule']},
-  {./captures/'echeances', t:'Échéances', h:'Plus de date oubliée', p:'Notez une échéance liée à un document : déclaration, contrat, renouvellement. Tiro vous la rappelle à l\'ouverture.', l:['Rappels à l\'ouverture','Liées à vos fichiers','Vue claire des semaines à venir']},
-  {./captures/'renommage', t:'Renommage', h:'Des noms propres, en lot', p:'Fini les « scan_0042.pdf » et « final_v3 ». Renommez des dizaines de fichiers d\'un coup avec la date, un préfixe ou un compteur.', l:['Aperçu avant de valider','Modèles prêts à l\'emploi','Annulable']},
-  {./captures/'doublons', t:'Doublons', h:'Récupérez de la place', p:'HENO repère les fichiers identiques et garde toujours un exemplaire. Les copies partent à la corbeille, seulement si vous confirmez.', l:['Comparaison par contenu','Un exemplaire toujours gardé','Passage par la corbeille Windows']},
-  {./captures/'album', t:'Album photo', h:'Vos photos triées, les floues repérées', p:'Rafales regroupées, photos floues signalées, séries par date. Vous choisissez ce que vous gardez.', l:['Rafales regroupées','Photos floues repérées','Suppression sur confirmation']}
+  {k:'v22_tableau.webp', t:'Tableau de bord', h:'Votre dossier en un coup d\'œil', p:'Nombre de fichiers, place utilisée, gros fichiers, doublons, répartition par type : tout s\'affiche dès l\'analyse, en moins d\'une seconde.', l:['Analyse instantanée','Dossiers système ignorés','Logiciels protégés']},
+  {k:'v22_explorateur.webp', t:'Explorateur', h:'Vos fichiers, avec de vraies icônes', p:'Un explorateur intégré, avec les icônes de dossiers que vous connaissez : Bureau, Documents, Images, Téléchargements. Accès rapide et dossiers récents à gauche.', l:['Icônes façon Windows','Liste ou grandes icônes','Accès rapide et récents']},
+  {k:'v22_organiser.webp', t:'Organiser', h:'Un plan de rangement, en un clic', p:'HENO regarde un dossier en vrac et propose un plan clair : par type de fichier, ou par année puis par type. Vous voyez le résultat avant d\'appliquer.', l:['Schéma avant / après','Rien d\'écrasé ni supprimé','Annulable en un clic']},
+  {k:'retrouver.webp', t:'Retrouver', h:'Demandez, Tiro trouve', p:'Tapez votre recherche comme vous la diriez : « mes photos de vacances de l\'été dernier ». Tiro comprend le type, la période et les mots-clés.', l:['Recherche en français courant','Filtres compris automatiquement','Aussi depuis le volet Tiro']},
+  {k:'range.webp', t:'Se range tout seul', h:'Le dossier Téléchargements reste propre', p:'Activez le rangement automatique : chaque nouveau fichier part dans le bon dossier, selon vos règles.', l:['Désactivé par défaut','Vos propres règles','Chaque rangement s\'annule']},
+  {k:'echeances.webp', t:'Échéances', h:'Plus de date oubliée', p:'Notez une échéance liée à un document : déclaration, contrat, renouvellement. Tiro vous la rappelle à l\'ouverture.', l:['Rappels à l\'ouverture','Liées à vos fichiers','Vue claire des semaines à venir']},
+  {k:'renommage.webp', t:'Renommage', h:'Des noms propres, en lot', p:'Fini les « scan_0042.pdf » et « final_v3 ». Renommez des dizaines de fichiers d\'un coup avec la date, un préfixe ou un compteur.', l:['Aperçu avant de valider','Modèles prêts à l\'emploi','Annulable']},
+  {k:'doublons.webp', t:'Doublons', h:'Récupérez de la place', p:'HENO repère les fichiers identiques et garde toujours un exemplaire. Les copies partent à la corbeille, seulement si vous confirmez.', l:['Comparaison par contenu','Un exemplaire toujours gardé','Passage par la corbeille Windows']},
+  {k:'album.webp', t:'Album photo', h:'Vos photos triées, les floues repérées', p:'Rafales regroupées, photos floues signalées, séries par date. Vous choisissez ce que vous gardez.', l:['Rafales regroupées','Photos floues repérées','Suppression sur confirmation']}
 ];
 const tabs=document.getElementById('tabs'), panel=document.getElementById('panel');
 tabs.innerHTML=F.map((f,i)=>`<button role="tab" id="t-${f.k}" aria-selected="${i==0}">${f.t}</button>`).join('');
 function show(i){
   const f=F[i];
   [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j==i));
-  panel.innerHTML=`<div><h3>${f.h}</h3><p>${f.p}</p><ul>${f.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="win"><img src="assets/captures/${f.k}.webp" width="1440" height="900" alt="Page ${f.t} de HENO ORGANIZER"></div>`;
+  panel.innerHTML=`<div><h3>${f.h}</h3><p>${f.p}</p><ul>${f.l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="win"><img src="./captures/${f.k}.webp" width="1440" height="900" alt="Page ${f.t} de HENO ORGANIZER"></div>`;
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...tabs.children].indexOf(b))});
 tabs.addEventListener('keydown',e=>{const c=[...tabs.children],i=c.indexOf(document.activeElement);if(i<0)return;let n=e.key=='ArrowRight'?i+1:e.key=='ArrowLeft'?i-1:null;if(n==null)return;n=(n+c.length)%c.length;c[n].focus();c[n].scrollIntoView({block:'nearest',inline:'nearest'});show(n)});
 show(0);
 
 const M=[['content','Content','Il vous accueille'],['reflechit','Réfléchit','Il analyse vos dossiers'],['alerte','Alerte','Il repère doublons et erreurs'],['bravo','Bravo','Il fête chaque rangement']];
-document.getElementById('moods').innerHTML=M.map(m=>`<div class="mood"><img src="assets/tiro/tiro_${m[0]}.svg" alt="Tiro ${m[1].toLowerCase()}" loading="lazy"><b>${m[1]}</b><p>${m[2]}</p></div>`).join('');
+document.getElementById('moods').innerHTML=M.map(m=>`<div class="mood"><img src="./tiro/tiro_${m[0]}.svg" alt="Tiro ${m[1].toLowerCase()}" loading="lazy"><b>${m[1]}</b><p>${m[2]}</p></div>`).join('');
 
 const P=['Auto-entrepreneur','TPE','Créateur','Particulier','Étudiant','Ado','École','Santé','Mairie'];
 document.getElementById('chips').innerHTML=P.map((p,i)=>`<span class="${i<3?'on':''}">${p}</span>`).join('');
 
 const ssA=(hl)=>`<div class="ss"><h4>Windows a protégé votre ordinateur</h4><p>Microsoft Defender SmartScreen a empêché le démarrage d'une application non reconnue. L'exécution de cette application peut présenter un risque pour votre ordinateur.</p><span class="more ${hl?'hl':''}">Informations complémentaires</span><div class="row"><span>Ne pas exécuter</span></div></div>`;
 const ssB=`<div class="ss"><h4>Windows a protégé votre ordinateur</h4><p>Application : HENO_ORGANIZER_Setup.exe<br>Éditeur : Éditeur inconnu</p><div class="row"><span class="dim hl">Exécuter quand même</span><span>Ne pas exécuter</span></div></div>`;
-const wiz=`<div class="wiz"><div class="top"><img src="assets/logo/heno_icone_64.png" alt=""><div><b>Installation de HENO ORGANIZER</b><br>Installation en cours…</div></div><div class="body">Copie des fichiers…<div class="bar"><i></i></div><p style="margin-top:14px">☑ Créer une icône sur le Bureau</p></div><div class="foot"><span>Suivant &gt;</span><span>Annuler</span></div></div>`;
+const wiz=`<div class="wiz"><div class="top"><img src="./logo/heno_icone_64.png" alt=""><div><b>Installation de HENO ORGANIZER</b><br>Installation en cours…</div></div><div class="body">Copie des fichiers…<div class="bar"><i></i></div><p style="margin-top:14px">☑ Créer une icône sur le Bureau</p></div><div class="foot"><span>Suivant &gt;</span><span>Annuler</span></div></div>`;
 const done=`<div class="done"><img src="assets/tiro/tiro_bravo.svg" alt=""><b>HENO est installé</b><p style="color:var(--mute)">Retrouvez-le dans le menu Démarrer.</p></div>`;
 const S=[
  {t:'Télécharger',s:'Ouvrir le fichier',scr:ssA(false),h:'Lancez l\'installateur',p:'Double-cliquez sur le fichier d\'installation HENO_ORGANIZER_Setup.exe. Si votre navigateur demande une confirmation, choisissez « Conserver ».'},
