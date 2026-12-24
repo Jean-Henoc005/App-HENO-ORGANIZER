@@ -13,6 +13,7 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+  
 h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.06;margin:0;letter-spacing:-.01em}
 h1{font-size:clamp(38px,6vw,64px);font-weight:800}
 h2{font-size:clamp(30px,4.2vw,46px);font-weight:800}
@@ -300,7 +301,7 @@ dialog p{color:var(--mute);margin-bottom:18px}
 const DL = 'https://github.com/jeanhenoc005/heno-organizer/releases/latest/download/HENO_ORGANIZER_Setup.exe';
 
 const F = [
-  {k:'v22_tableau.webp', t:'Tableau de bord', h:'Votre dossier en un coup d\'œil', p:'Nombre de fichiers, place utilisée, gros fichiers, doublons, répartition par type : tout s\'affiche dès l\'analyse, en moins d\'une seconde.', l:['Analyse instantanée','Dossiers système ignorés','Logiciels protégés']},
+  {k:./captures/'v22_tableau.webp', t:'Tableau de bord', h:'Votre dossier en un coup d\'œil', p:'Nombre de fichiers, place utilisée, gros fichiers, doublons, répartition par type : tout s\'affiche dès l\'analyse, en moins d\'une seconde.', l:['Analyse instantanée','Dossiers système ignorés','Logiciels protégés']},
   {k:'v22_explorateur.webp', t:'Explorateur', h:'Vos fichiers, avec de vraies icônes', p:'Un explorateur intégré, avec les icônes de dossiers que vous connaissez : Bureau, Documents, Images, Téléchargements. Accès rapide et dossiers récents à gauche.', l:['Icônes façon Windows','Liste ou grandes icônes','Accès rapide et récents']},
   {k:'v22_organiser.webp', t:'Organiser', h:'Un plan de rangement, en un clic', p:'HENO regarde un dossier en vrac et propose un plan clair : par type de fichier, ou par année puis par type. Vous voyez le résultat avant d\'appliquer.', l:['Schéma avant / après','Rien d\'écrasé ni supprimé','Annulable en un clic']},
   {k:'retrouver.webp', t:'Retrouver', h:'Demandez, Tiro trouve', p:'Tapez votre recherche comme vous la diriez : « mes photos de vacances de l\'été dernier ». Tiro comprend le type, la période et les mots-clés.', l:['Recherche en français courant','Filtres compris automatiquement','Aussi depuis le volet Tiro']},
